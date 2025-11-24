@@ -1,0 +1,22 @@
+:root{ --accent:#0066cc; --max-width:1000px }
+*{box-sizing:border-box}
+body{font-family:Inter,Arial,Helvetica,sans-serif;margin:0;color:#222;line-height:1.5;background:#fff}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+.site-header{background:#f8f9fb;padding:.75rem 0;border-bottom:1px solid #eee}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand h1{margin:0;font-size:1.25rem}
+.subtitle{margin:0;font-size:.85rem;color:#666}
+.main-nav a{margin-left:1rem;text-decoration:none;color:#333}
+.hero{display:flex;gap:1rem;align-items:center;padding:2rem 0}
+.profile{width:150px;height:150px;object-fit:cover;border-radius:8px;border:1px solid #ddd}
+.btn{display:inline-block;padding:.5rem 1rem;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none;border:none;cursor:pointer}
+.highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin-top:1.25rem}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.project-card{padding:1rem;border:1px solid #eee;border-radius:8px;background:#fafafa}
+.contact-form label{display:block;margin-bottom:.75rem}
+.contact-form input,.contact-form textarea{width:100%;padding:.5rem;border:1px solid #ccc;border-radius:6px;margin-top:.25rem}
+.messages{margin-bottom:1rem}
+.message{padding:.5rem;border:1px solid #eee;border-radius:6px;background:#f7f7f7;margin-bottom:.5rem}
+.about-grid{display:grid;grid-template-columns:200px 1fr;gap:1rem;align-items:start}
+.about-photo{width:180px;border-radius:8px}
+@media(max-width:700px){.hero{flex-direction:column;text-align:center}.about-grid{grid-template-columns:1fr} .main-nav{display:none}}

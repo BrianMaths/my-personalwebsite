@@ -1,0 +1,12 @@
+Brian Muhindo
+Diploma in Information Technology — Bugema University
+Email: your.email@example.com
+Phone: +256 775911760
+
+Summary:
+Web developer and IT student with experience building responsive websites and client-side demos.
+
+Skills:
+- HTML, CSS, JavaScript
+- Client-side form demos (localStorage)
+- Git, GitHub, VS Code
